@@ -27,7 +27,7 @@ Description: Automates the production of spreadsheets that follow
     Supports the creation of reference tables, including cover sheets, contents 
     tables, notes tables and data tables. Cover sheets, contents tables and 
     notes tables support internal and external hyperlinks.
-    Built using the 'openxlsx' package, allowing users to the flexibility to 
+    Built using the 'openxlsx' package, allowing users the flexibility to 
     customise spreadsheet formatting and styles using 'openxlsx' functions.
 License: MIT + file LICENSE
 Encoding: UTF-8
