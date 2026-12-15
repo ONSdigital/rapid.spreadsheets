@@ -69,7 +69,7 @@ You can also easily add links to your cover sheet by creating a `data.frame` tha
 ```{r}
 cover_sheet_links <- data.frame(
   rows = c(15, 18),
-  links = c("https://github.com/RAPID-ONS", "mailto:email@email.uk"))
+  links = c("https://github.com/ONSdigital/rapid.spreadsheets", "mailto:email@email.uk"))
 ```
  
 Now you can create cover sheet with arguments for `replacements` and `hyperlinks` using `create_cover_sheet` function.
@@ -119,8 +119,8 @@ Here we want to add two links in rows 3 and 9. Note, that you will need that thi
 ```{r}
 hyperlinks <- data.frame(
   rows = c(3, 9),
-  links = c("https://rapid-ons.github.io/training",
-            "https://github.com/RAPID-ONS/rapid.spreadsheets"))
+  links = c("https://analysisfunction.civilservice.gov.uk/policy-store/releasing-statistics-in-spreadsheets/",
+            "https://github.com/ONSdigital/rapid.spreadsheets"))
 ```
 
 We can also add additional subtitles to our contents sheet if we like to. To do so, we create a character vector where each element will be changed into additional row of text and places under the sheet title.

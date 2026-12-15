@@ -4,6 +4,9 @@
 #'
 #' @return List containing styles to use within `openxlsx::addStyle()` function.
 #'
+#' @examples
+#' styles <- create_styles()
+#'
 #' @import openxlsx
 #' @export
 

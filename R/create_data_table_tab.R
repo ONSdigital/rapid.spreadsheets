@@ -35,6 +35,25 @@
 #'
 #' @return Adds a worksheet with data table to existing `openxlsx` workbook.
 #'
+#' @examples
+#' wb <- openxlsx::createWorkbook()
+#'
+#' table_data <- data.frame(
+#'   Year = c(2023, 2024, 2025),
+#'   Sex = c("Male", "Female", "Male"),
+#'   Deaths = c(100, 150, 200),
+#'   Rate = c(2.51, 3.42, 4.13)
+#' )
+#'
+#' create_data_table_tab(
+#'   wb = wb,
+#'   df = table_data,
+#'   tab_name = "Table_1",
+#'   no_decimal = 3,
+#'   two_decimal = 4,
+#'   left_align = 1
+#' )
+#'
 #' @import openxlsx
 #'
 #' @export

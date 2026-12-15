@@ -31,6 +31,21 @@
 #'
 #' @return Adds a new contents/notes worksheet to existing `openxlsx` workbook.
 #'
+#' @examples
+#' wb <- openxlsx::createWorkbook()
+#'
+#' contents <- data.frame(
+#'   Table = c("Table 1", "Table 2", "Table 3"),
+#'   Description = c("Population", "Employment", "Health")
+#' )
+#'
+#' create_contents_notes(
+#'   wb = wb,
+#'   df = contents,
+#'   additional_text = c("Source: ONS"),
+#'   border_type = "vertical"
+#' )
+#'
 #' @import openxlsx
 #'
 #' @export
