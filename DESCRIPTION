@@ -1,40 +1,48 @@
 Package: rapid.spreadsheets
 Type: Package
-Title: Create reproducible and accessible spreadsheets
-Version: 0.1.0
+Title: Create Reproducible and Accessible Spreadsheets
+Version: 1.0.0
 Authors@R: c(
-    person("Hannah", "Bunk", role = "aut"),
     person("Patrycja", "Delong-Smith", role = "aut"),
+    person("Megan", "Munro", role = "aut"),
+    person("Hannah", "Bunk", role = "aut"),
     person("Emyr", "John", role = "aut"),
     person("Steve", "Reynolds", role = "aut"),
-    person("Megan", "Munro", role = "aut"),
-    person("RAPID team", email = "DASCH_RAPID@ons.gov.uk", role = "cre"),
-    person("Office for National Statistics", role = c("cph", "fnd")))
-Maintainer: RAPID team <DASCH_RAPID@ons.gov.uk>
-Description: rapid.spreadsheets can help you automate production of
-    spreadsheets that follow accessibility guidelines outlined in:
-    <https://analysisfunction.civilservice.gov.uk/policy-store/releasing-statistics-in-spreadsheets/>
-    It supports creating reference tables that can include: Cover sheet,
-    Contents table, Notes table and Data tables. Aside from data tables, all
-    sheet types support use of internal and external hyperlinks. As
-    rapid.spreadsheets package was built using openxlsx workbooks it provides
-    users with flexibility to add and modify formatting styles using openxlsx
-    functions.
-License: MIT plus LICENCE file
+    person(
+        "Ben", 
+        "Bowen", 
+        email = "DASCH_RAPID@ons.gov.uk",
+        role = c("aut", "cre")
+    ),
+    person(
+        "Office for National Statistics",
+        role = c("cph", "fnd"),
+        comment = "Data Science Team in Analysis Unit, National Statistician's Office"
+    )
+    )
+Description: Automates the production of spreadsheets that follow
+    accessibility guidelines outlined in the Government Analysis Function's
+    guidance on releasing statistics in spreadsheets
+    <https://analysisfunction.civilservice.gov.uk/policy-store/releasing-statistics-in-spreadsheets/>.
+    Supports the creation of reference tables, including cover sheets, contents 
+    tables, notes tables and data tables. Cover sheets, contents tables and 
+    notes tables support internal and external hyperlinks.
+    Built using the 'openxlsx' package, allowing users to the flexibility to 
+    customise spreadsheet formatting and styles using 'openxlsx' functions.
+License: MIT + file LICENSE
 Encoding: UTF-8
+Config/roxygen2/version: 8.1.0
 Roxygen: list(markdown = TRUE)
-LazyData: true
 Suggests: 
     knitr,
     rmarkdown,
     testthat (>= 3.0.0),
     tidyxl
 Config/testthat/edition: 3
-RoxygenNote: 7.3.3
-URL: https://github.com/RAPID-ONS/rapid.spreadsheets
-BugReports: https://github.com/RAPID-ONS/rapid.spreadsheets/issues
+URL: https://github.com/ONSdigital/rapid.spreadsheets
+BugReports: https://github.com/ONSdigital/rapid.spreadsheets/issues
 Imports: 
     dplyr,
-    stringr,
-    openxlsx
+    openxlsx,
+    stringr
 VignetteBuilder: knitr

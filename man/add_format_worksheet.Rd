@@ -47,3 +47,16 @@ follow accessibility guidelines.
 This function will add a new worksheet with formatting that
 follows accessibility guidelines to an \code{openxlsx} workbook.
 }
+\examples{
+wb <- openxlsx::createWorkbook()
+
+add_format_worksheet(
+  wb = wb,
+  ncol_df = 3,
+  nrow_df = 5,
+  tab_name = "Table_1",
+  heading = "Population by age group",
+  border_type = "vertical"
+)
+
+}

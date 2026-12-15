@@ -12,3 +12,7 @@ List containing styles to use within \code{openxlsx::addStyle()} function.
 \description{
 A function to create common \code{openxlsx} styles.
 }
+\examples{
+styles <- create_styles()
+
+}

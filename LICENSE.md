@@ -1,6 +1,6 @@
-MIT Licence
+# MIT License
 
-Copyright (c) Crown Copyright
+Copyright (c) 2023 Crown Copyright (Office for National Statistics)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

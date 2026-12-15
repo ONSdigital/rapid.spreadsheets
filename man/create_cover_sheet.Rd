@@ -59,31 +59,38 @@ This function adds a Cover sheet worksheet to an \code{openxlsx}
 workbook.
 }
 \examples{
-\dontrun{
 wb <- openxlsx::createWorkbook()
 
-replacements <- data.frame(
- replace = c('!release_date!', '!copyright!'),
- with = c('23 August 2022', '2022')
- )
+cover_sheet_text <- data.frame(
+  V1 = c(
+    "Monthly provisional figures",
+    "Information",
+    "Released: !release_date!",
+    "Things you need to know",
+    "These are provisional statistics.",
+    "Feedback",
+    "Visit our website for more information.",
+    "Copyright and reproduction",
+    "© Crown copyright !copyright!"
+  )
+)
 
-cover_sheet_text <- read.csv(
-  "data/Cover_sheet.txt",
-  header = FALSE,
-  sep = "\n", quote = "",
-  fileEncoding = "UTF-8-BOM")
+replacements <- data.frame(
+  replace = c("!release_date!", "!copyright!"),
+  with = c("23 August 2022", "2022")
+)
 
 hyperlinks <- data.frame(
-  rows = c(19, 31),
-  links = c('https://www.ons.gov.uk', 'mailto:Health.Data@ons.gov.uk'))
+  rows = 7,
+  links = "https://www.ons.gov.uk"
+)
 
-create_cover_sheet(wb,
+create_cover_sheet(
+  wb,
   text_df = cover_sheet_text,
   replacements = replacements,
-  subheadings = c(5, 9, 16),
-  rows_to_bold = c(2:4, 45),
-  hyperlinks = hyperlinks)
-}
-
-
+  subheadings = c(2, 4, 6, 8),
+  rows_to_bold = c(9),
+  hyperlinks = hyperlinks
+)
 }

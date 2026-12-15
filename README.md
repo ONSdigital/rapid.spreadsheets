@@ -11,9 +11,16 @@ Aside from data tables, all sheet types support use of internal and external hyp
 
 ## Installation instructions
 
-To install the package you can either:
+To install the package you can:
 
-Download the package repository and run:
+
+Install the latest release version directly from CRAN:
+
+``` r
+install.packages("rapid.spreadsheets")
+```
+
+or download the package repository and run:
 
 ```{r}
 devtools::install("rapid.spreadsheets", dependencies = TRUE, build_vignettes = TRUE)
